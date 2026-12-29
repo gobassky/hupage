@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15171a">
+<title>Hupage mockup</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <div id="pager" class="pager" aria-label="Hupage pager mockup">
+    <div class="clip" aria-hidden="true"></div>
+    <div class="toprow">
+      <div class="brand">HUPAGE</div>
+      <div class="grille" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="led" id="led" aria-hidden="true"></div>
+    </div>
+
+    <div class="lcdwrap">
+      <div class="lcd" id="lcd" tabindex="0" role="button" aria-label="Pager screen, tap for backlight">
+        <div class="ghost" aria-hidden="true">88:88<span>8888888888888888</span></div>
+        <div class="status" id="status">
+          <span class="icons">
+            <svg id="icBell" class="ic" viewBox="0 0 16 16" aria-label="beep"><path d="M8 1.5a4 4 0 0 0-4 4v3L2.5 11h11L12 8.5v-3a4 4 0 0 0-4-4zM6.5 12.5a1.5 1.5 0 0 0 3 0z"/></svg>
+            <svg id="icVibe" class="ic" viewBox="0 0 16 16" aria-label="vibrate" hidden><rect x="5" y="2" width="6" height="12" rx="1"/><path d="M2.5 4.5v7M1 6v4M13.5 4.5v7M15 6v4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+            <svg id="icMute" class="ic" viewBox="0 0 16 16" aria-label="silent" hidden><path d="M8 1.5a4 4 0 0 0-4 4v3L2.5 11h11L12 8.5v-3a4 4 0 0 0-4-4zM6.5 12.5a1.5 1.5 0 0 0 3 0z"/><path d="M2 2l12 12" stroke="currentColor" stroke-width="1.6"/></svg>
+            <svg id="icNight" class="ic" viewBox="0 0 16 16" aria-label="night light" hidden><path d="M10 1.5A6.5 6.5 0 1 0 14.5 10 5 5 0 0 1 10 1.5z"/></svg>
+            <svg id="icNew" class="ic blink" viewBox="0 0 16 16" aria-label="unread" hidden><rect x="1" y="4" width="14" height="9" rx="1"/><path d="M1.5 4.5L8 9l6.5-4.5" stroke="#9fb08a" stroke-width="1.2" fill="none"/></svg>
+          </span>
+          <span class="st-mid" id="stLabel"></span>
+          <span class="slot" id="slot"></span>
+          <svg class="ic batt" viewBox="0 0 22 12" aria-label="battery"><rect x="0.6" y="0.6" width="18" height="10.8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="19.5" y="3.5" width="2" height="5"/><rect x="2.2" y="2.2" width="4.6" height="7.6"/><rect x="7.6" y="2.2" width="4.6" height="7.6"/><rect x="13" y="2.2" width="4.6" height="7.6"/></svg>
+        </div>
+        <div class="screen" id="screen" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="model">HP-01 &middot; CODED PAGER</div>
+
+    <div class="keys">
+      <button type="button" class="key round" id="btnLeft" aria-label="Left"><span>&#9664;</span><em>LEFT</em></button>
+      <button type="button" class="key big" id="btnRead" aria-label="Read"><span>&#9670;</span><em>READ</em></button>
+      <button type="button" class="key big" id="btnSelect" aria-label="Select / menu"><span>&#9632;</span><em>SELECT</em></button>
+      <button type="button" class="key round" id="btnRight" aria-label="Right"><span>&#9654;</span><em>RIGHT</em></button>
+    </div>
+
+    <div class="modes" role="radiogroup" aria-label="Alert mode">
+      <span class="modes-label">ALERT</span>
+      <div class="slide" id="modeSlide">
+        <button type="button" data-mode="beep" role="radio">BEEP</button>
+        <button type="button" data-mode="vibrate" role="radio">VIBE</button>
+        <button type="button" data-mode="silent" role="radio">SILENT</button>
+      </div>
+      <button type="button" class="nightbtn" id="btnNight" aria-pressed="false">NIGHT</button>
+    </div>
+  </div>
+
+  <div class="demo" id="demoPanel">
+    <div class="demo-title">DEMO CONTROLS <span>(not part of the pager)</span></div>
+    <div class="demo-row">
+      <button type="button" id="btnPageNow">Page me now</button>
+      <button type="button" id="btnDemo" aria-pressed="false">Pause demo</button>
+      <button type="button" id="btnReset">Reset mockup</button>
+    </div>
+    <div class="demo-note" id="demoNote">Demo feed: a fake trading page every 15&ndash;30 s.</div>
+    <div class="demo-note small">Mockup with demo data only. No server, nothing is sent or received.</div>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
