@@ -16,6 +16,8 @@
 </head>
 <body>
 <main id="stage">
+ <div id="device" class="device">
+  <!-- ================= TOP HALF: the pager ================= -->
   <div id="pager" class="pager" aria-label="Hupage pager mockup">
     <div class="clip" aria-hidden="true"></div>
     <div class="toprow">
@@ -43,8 +45,6 @@
       </div>
     </div>
 
-    <div class="model">HP-01 &middot; CODED PAGER</div>
-
     <div class="keys">
       <button type="button" class="key round" id="btnLeft" aria-label="Left"><span>&#9664;</span><em>LEFT</em></button>
       <button type="button" class="key big" id="btnRead" aria-label="Read"><span>&#9670;</span><em>READ</em></button>
@@ -63,16 +63,22 @@
     </div>
   </div>
 
-  <div class="demo" id="demoPanel">
-    <div class="demo-title">DEMO CONTROLS <span>(not part of the pager)</span></div>
-    <div class="demo-row">
-      <button type="button" id="btnPageNow">Page me now</button>
-      <button type="button" id="btnDemo" aria-pressed="false">Pause demo</button>
-      <button type="button" id="btnReset">Reset mockup</button>
+  <!-- ================= BOTTOM HALF: service apps ================= -->
+  <div id="deck" class="deck" aria-label="Service apps">
+    <div class="home" id="home">
+      <div class="home-head"><span>SERVICES</span><span class="home-sub">MY PAGER NO. 888-0001</span></div>
+      <div class="grid" id="grid"></div>
     </div>
-    <div class="demo-note" id="demoNote">Demo feed: a fake trading page every 15&ndash;30 s.</div>
-    <div class="demo-note small">Mockup with demo data only. No server, nothing is sent or received.</div>
+    <section class="sheet" id="sheet" hidden aria-labelledby="sheetTitle">
+      <header class="sheet-bar">
+        <button type="button" class="back" id="sheetBack" aria-label="Back to services">&#8249; Back</button>
+        <h2 id="sheetTitle"></h2>
+        <span class="sheet-spacer" aria-hidden="true"></span>
+      </header>
+      <div class="sheet-body" id="sheetBody"></div>
+    </section>
   </div>
+ </div>
 </main>
 <script src="app.js"></script>
 </body>

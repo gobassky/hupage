@@ -1,4 +1,4 @@
-const CACHE = 'hupage-mockup-v1';
+const CACHE = 'hupage-mockup-v2';
 const FILES = ['./','index.html','style.css','app.js','manifest.json',
   'fonts/vt323.ttf','fonts/pressstart.ttf',
   'icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
