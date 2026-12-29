@@ -215,3 +215,15 @@ body{background:radial-gradient(ellipse at 50% 20%,#26292e 0%,#15171a 60%,#0d0e1
   .lcd{padding:3px 8px 4px}
   .status{height:16px;font-size:15px}
 }
+
+/* ---------- v3: live mode ---------- */
+.screen .big.long{font-size:clamp(24px,7.2vw,36px);letter-spacing:1px}
+.flash-ok.bad{color:#ff9a90}
+.mynum{text-align:center;padding:12px 10px 10px;border-radius:12px;background:linear-gradient(180deg,#a7b892,#8fa17a);color:#1e2819;box-shadow:inset 0 2px 6px rgba(0,0,0,.35)}
+.mynum .lbl{font-family:'PressStart',monospace;font-size:8px;letter-spacing:1px;opacity:.75}
+.mynum .num{font-family:'VT323',monospace;font-size:46px;line-height:1;letter-spacing:3px;margin-top:4px}
+.mynum .nm{font-size:12px;opacity:.75;text-transform:uppercase;letter-spacing:1px}
+.steps{font-size:13px;line-height:1.45;color:#e3e5e9;padding:10px;border-radius:12px;background:#2a2620;border:1px solid #5a4a2a}
+.shareic{display:inline-block;border:1px solid #c9ccd1;border-radius:4px;padding:0 4px;font-size:11px;line-height:15px}
+.okline{font-size:13px;color:#d9f2b0}
+.linkbtn{background:none;border:none;color:#a9c97f;text-decoration:underline;font-size:12px;padding:0;cursor:pointer}

@@ -1,7 +1,7 @@
 {
-  "name": "Hupage (mockup)",
+  "name": "Hupage",
   "short_name": "Hupage",
-  "description": "Hupage coded-pager mockup with demo data",
+  "description": "Hupage: a coded pager for your phone",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

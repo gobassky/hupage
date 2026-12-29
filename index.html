@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#15171a">
-<title>Hupage mockup</title>
+<title>Hupage</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -18,7 +18,7 @@
 <main id="stage">
  <div id="device" class="device">
   <!-- ================= TOP HALF: the pager ================= -->
-  <div id="pager" class="pager" aria-label="Hupage pager mockup">
+  <div id="pager" class="pager" aria-label="Hupage pager">
     <div class="clip" aria-hidden="true"></div>
     <div class="toprow">
       <div class="brand">HUPAGE</div>
@@ -66,7 +66,7 @@
   <!-- ================= BOTTOM HALF: service apps ================= -->
   <div id="deck" class="deck" aria-label="Service apps">
     <div class="home" id="home">
-      <div class="home-head"><span>SERVICES</span><span class="home-sub">MY PAGER NO. 888-0001</span></div>
+      <div class="home-head"><span>SERVICES</span><span class="home-sub" id="myNo">DEMO PAGER NO. 888-0001</span></div>
       <div class="grid" id="grid"></div>
     </div>
     <section class="sheet" id="sheet" hidden aria-labelledby="sheetTitle">
@@ -80,6 +80,7 @@
   </div>
  </div>
 </main>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
